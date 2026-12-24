@@ -1,0 +1,14 @@
+{
+  "name": "dotrain",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:client": "bun run --cwd client dev",
+    "dev:server": "bun run --cwd server dev",
+    "dev": "bun run --parallel dev:client dev:server"
+  }
+}
