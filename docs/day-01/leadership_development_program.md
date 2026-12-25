@@ -64,11 +64,11 @@ No industry, organizational strategy, or company case information was supplied. 
 
 ## 2. Three-day syllabus
 
-| Day | Focus | Learning blocks | Practical group work | Participant output |
-|---|---|---|---|---|
-| **Day 1** | **Leadership** | Program opening and baseline reflection; the middle manager's leadership role; self-awareness and leadership flexibility; trust, accountability, and team climate | Leadership moment mapping; leadership response case; team climate diagnosis | Personal leadership strengths and one behavior to practise |
-| **Day 2** | **Communication** | Communication for alignment; listening and checking understanding; feedback; difficult conversations | Message cascade challenge; listening triads; SBI feedback role-play; difficult conversation rehearsal | A clear team message and a prepared feedback conversation |
-| **Day 3** | **Decision-making** | Decision framing; evidence, uncertainty, and judgment traps; participation and decision rights; integrated application | Decision-quality lab; cross-functional project recovery simulation; peer review | One-page decision brief and a 30-day action plan |
+| Day       | Focus               | Learning blocks                                                                                                                                                   | Practical group work                                                                                  | Participant output                                         |
+| --------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| **Day 1** | **Leadership**      | Program opening and baseline reflection; the middle manager's leadership role; self-awareness and leadership flexibility; trust, accountability, and team climate | Leadership moment mapping; leadership response case; team climate diagnosis                           | Personal leadership strengths and one behavior to practise |
+| **Day 2** | **Communication**   | Communication for alignment; listening and checking understanding; feedback; difficult conversations                                                              | Message cascade challenge; listening triads; SBI feedback role-play; difficult conversation rehearsal | A clear team message and a prepared feedback conversation  |
+| **Day 3** | **Decision-making** | Decision framing; evidence, uncertainty, and judgment traps; participation and decision rights; integrated application                                            | Decision-quality lab; cross-functional project recovery simulation; peer review                       | One-page decision brief and a 30-day action plan           |
 
 ### Suggested learning flow
 
@@ -112,15 +112,15 @@ No industry, organizational strategy, or company case information was supplied. 
 
 ### Materials and equipment
 
-| Item | Purpose |
-|---|---|
-| Projector, screen, and presentation laptop | Facilitator inputs and activity instructions |
-| Five flipcharts or large paper pads | Group analysis and report-backs |
-| Markers, sticky notes, and voting dots | Brainstorming, prioritization, and reflection |
-| Participant workbook | Notes, self-assessments, worksheets, and action plan |
-| Printed case cards and role cards | Leadership, communication, and decision simulations |
-| Timer | Keep practice and report-back rounds focused |
-| Feedback and observation checklists | Structured peer learning |
+| Item                                       | Purpose                                              |
+| ------------------------------------------ | ---------------------------------------------------- |
+| Projector, screen, and presentation laptop | Facilitator inputs and activity instructions         |
+| Five flipcharts or large paper pads        | Group analysis and report-backs                      |
+| Markers, sticky notes, and voting dots     | Brainstorming, prioritization, and reflection        |
+| Participant workbook                       | Notes, self-assessments, worksheets, and action plan |
+| Printed case cards and role cards          | Leadership, communication, and decision simulations  |
+| Timer                                      | Keep practice and report-back rounds focused         |
+| Feedback and observation checklists        | Structured peer learning                             |
 
 ### Learning agreements
 
@@ -137,15 +137,15 @@ At the beginning of Day 1, invite the group to agree on these working principles
 
 Ask participants to rate their current confidence from **1 (developing) to 5 (highly confident)**. Repeat the same assessment at the end of Day 3.
 
-| Capability | Baseline (1–5) | End of program (1–5) | Evidence I will look for at work |
-|---|---:|---:|---|
-| I can adapt my leadership approach to the situation. |  |  |  |
-| I can establish clear expectations and accountability. |  |  |  |
-| I can communicate priorities in a way people understand. |  |  |  |
-| I can listen, clarify, and check understanding. |  |  |  |
-| I can give specific, constructive feedback. |  |  |  |
-| I can make and explain a structured decision. |  |  |  |
-| I can involve the right people without avoiding accountability. |  |  |  |
+| Capability                                                      | Baseline (1–5) | End of program (1–5) | Evidence I will look for at work |
+| --------------------------------------------------------------- | -------------: | -------------------: | -------------------------------- |
+| I can adapt my leadership approach to the situation.            |                |                      |                                  |
+| I can establish clear expectations and accountability.          |                |                      |                                  |
+| I can communicate priorities in a way people understand.        |                |                      |                                  |
+| I can listen, clarify, and check understanding.                 |                |                      |                                  |
+| I can give specific, constructive feedback.                     |                |                      |                                  |
+| I can make and explain a structured decision.                   |                |                      |                                  |
+| I can involve the right people without avoiding accountability. |                |                      |                                  |
 
 This is a reflective learning tool, not a validated psychometric assessment or a performance rating.
 
@@ -159,9 +159,9 @@ This is a reflective learning tool, not a validated psychometric assessment or a
 
 ### References and bibliography for this module
 
-- Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
-- Northouse, P. G. (2021). *Leadership: Theory and practice* (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
-- Yukl, G. A., & Gardner, W. L. (2020). *Leadership in organizations* (9th ed.). Pearson. https://www.pearson.com/en-us/subject-catalog/p/leadership-in-organizations/P200000006445
+- Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+- Northouse, P. G. (2021). _Leadership: Theory and practice_ (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
+- Yukl, G. A., & Gardner, W. L. (2020). _Leadership in organizations_ (9th ed.). Pearson. https://www.pearson.com/en-us/subject-catalog/p/leadership-in-organizations/P200000006445
 
 ### Purpose
 
@@ -270,9 +270,9 @@ Complete the following statements:
 
 ### References and bibliography for this module
 
-- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
-- Heifetz, R. A., Grashow, A., & Linsky, M. (2009). *The practice of adaptive leadership: Tools and tactics for changing your organization and the world*. Harvard Business Press. https://store.hbr.org/product/the-practice-of-adaptive-leadership-tools-and-tactics-for-changing-your-organization-and-the-world/5764
-- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? *Small Group Research, 36*(5), 555–599. https://doi.org/10.1177/1046496405277134
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
+- Heifetz, R. A., Grashow, A., & Linsky, M. (2009). _The practice of adaptive leadership: Tools and tactics for changing your organization and the world_. Harvard Business Press. https://store.hbr.org/product/the-practice-of-adaptive-leadership-tools-and-tactics-for-changing-your-organization-and-the-world/5764
+- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? _Small Group Research, 36_(5), 555–599. https://doi.org/10.1177/1046496405277134
 
 ### Purpose
 
@@ -334,13 +334,13 @@ Some problems can be solved by applying existing expertise or procedures. Other 
 
 **Team climate worksheet**
 
-| Question | Group notes |
-|---|---|
-| What behavior can we observe? |  |
-| What might be causing or reinforcing it? |  |
-| What should the manager start, stop, or continue doing? |  |
-| What is one small experiment for the next two weeks? |  |
-| What evidence would show improvement? |  |
+| Question                                                | Group notes |
+| ------------------------------------------------------- | ----------- |
+| What behavior can we observe?                           |             |
+| What might be causing or reinforcing it?                |             |
+| What should the manager start, stop, or continue doing? |             |
+| What is one small experiment for the next two weeks?    |             |
+| What evidence would show improvement?                   |             |
 
 **Debrief questions**
 
@@ -364,9 +364,9 @@ Each participant shares with a partner:
 
 ### References and bibliography for this module
 
-- Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
-- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? *Small Group Research, 36*(5), 555–599. https://doi.org/10.1177/1046496405277134
-- Stone, D., Patton, B., & Heen, S. (2010). *Difficult conversations: How to discuss what matters most* (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
+- Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? _Small Group Research, 36_(5), 555–599. https://doi.org/10.1177/1046496405277134
+- Stone, D., Patton, B., & Heen, S. (2010). _Difficult conversations: How to discuss what matters most_ (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
 
 ### Purpose
 
@@ -469,8 +469,8 @@ A department must change how it handles incoming work because several teams are 
 ### References and bibliography for this module
 
 - Center for Creative Leadership. (2025, August 19). Use Situation-Behavior-Impact (SBI) to understand intent. https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/
-- Fisher, R., Ury, W., & Patton, B. (2011). *Getting to yes: Negotiating agreement without giving in* (3rd ed.). Penguin Books. https://catalog.wake.gov/Record/687953
-- Stone, D., Patton, B., & Heen, S. (2010). *Difficult conversations: How to discuss what matters most* (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
+- Fisher, R., Ury, W., & Patton, B. (2011). _Getting to yes: Negotiating agreement without giving in_ (3rd ed.). Penguin Books. https://catalog.wake.gov/Record/687953
+- Stone, D., Patton, B., & Heen, S. (2010). _Difficult conversations: How to discuss what matters most_ (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
 
 ### Purpose
 
@@ -585,8 +585,8 @@ Participants write one message they need to communicate more clearly and one fee
 
 ### References and bibliography for this module
 
-- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist, 64*(6), 515–526. https://doi.org/10.1037/a0016755
-- Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science, 185*(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
+- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. _American Psychologist, 64_(6), 515–526. https://doi.org/10.1037/a0016755
+- Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. _Science, 185_(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
 
 ### Purpose
 
@@ -691,23 +691,23 @@ The scenario does not provide enough information to prove that one option is bes
 
 ### One-page decision brief template
 
-| Field | Notes |
-|---|---|
-| Decision to be made |  |
-| Decision owner |  |
-| Required decision date |  |
-| Desired outcome |  |
-| Constraints |  |
-| Confirmed facts |  |
-| Assumptions |  |
-| Unknowns to check |  |
-| Options considered |  |
-| Criteria used |  |
-| Preferred option and rationale |  |
-| Main risks and mitigations |  |
-| What evidence could change the decision? |  |
-| Action owner(s) and due dates |  |
-| Review date or trigger |  |
+| Field                                    | Notes |
+| ---------------------------------------- | ----- |
+| Decision to be made                      |       |
+| Decision owner                           |       |
+| Required decision date                   |       |
+| Desired outcome                          |       |
+| Constraints                              |       |
+| Confirmed facts                          |       |
+| Assumptions                              |       |
+| Unknowns to check                        |       |
+| Options considered                       |       |
+| Criteria used                            |       |
+| Preferred option and rationale           |       |
+| Main risks and mitigations               |       |
+| What evidence could change the decision? |       |
+| Action owner(s) and due dates            |       |
+| Review date or trigger                   |       |
 
 ---
 
@@ -715,9 +715,9 @@ The scenario does not provide enough information to prove that one option is bes
 
 ### References and bibliography for this module
 
-- Northouse, P. G. (2021). *Leadership: Theory and practice* (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
-- Vroom, V. H., & Jago, A. G. (2007). The role of the situation in leadership. *American Psychologist, 62*(1), 17–24. https://doi.org/10.1037/0003-066X.62.1.17
-- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? *Small Group Research, 36*(5), 555–599. https://doi.org/10.1177/1046496405277134
+- Northouse, P. G. (2021). _Leadership: Theory and practice_ (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
+- Vroom, V. H., & Jago, A. G. (2007). The role of the situation in leadership. _American Psychologist, 62_(1), 17–24. https://doi.org/10.1037/0003-066X.62.1.17
+- Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? _Small Group Research, 36_(5), 555–599. https://doi.org/10.1177/1046496405277134
 
 ### Purpose
 
@@ -817,16 +817,16 @@ A cross-functional project is behind its planned progress. The organization need
 
 Each participant selects one priority behavior from the program and completes the plan below. Encourage a behavior that is specific enough to observe and realistic enough to practise within 30 days.
 
-| Action planning question | Participant response |
-|---|---|
-| The leadership situation I want to improve is… |  |
-| The behavior I will practise is… |  |
-| I will practise it with / in… |  |
-| My first action will be completed by… |  |
-| The support or resource I need is… |  |
-| Evidence that the behavior is improving will include… |  |
-| A peer or manager who can check in with me is… |  |
-| I will review progress on… |  |
+| Action planning question                              | Participant response |
+| ----------------------------------------------------- | -------------------- |
+| The leadership situation I want to improve is…        |                      |
+| The behavior I will practise is…                      |                      |
+| I will practise it with / in…                         |                      |
+| My first action will be completed by…                 |                      |
+| The support or resource I need is…                    |                      |
+| Evidence that the behavior is improving will include… |                      |
+| A peer or manager who can check in with me is…        |                      |
+| I will review progress on…                            |                      |
 
 ### Program close and post-assessment
 
@@ -844,26 +844,26 @@ Close with three questions:
 
 The following outline can be used to create the in-person slide deck. It is a presentation structure, not a separate designed PowerPoint file.
 
-| Slide | Title | Main content / visual suggestion |
-|---:|---|---|
-| 1 | Leadership Development Program | Program title, <brand-taglines>brand tagline</brand-taglines>, facilitator, and date |
-| 2 | Why leadership matters in the middle | Diagram showing the middle manager connecting direction, peers, and teams |
-| 3 | Program outcomes and three-day journey | Leadership → Communication → Decision-making pathway |
-| 4 | Learning agreements | Six group agreements from the facilitator preparation section |
-| 5 | The middle manager's leadership role | Upward, across, and downward responsibilities |
-| 6 | Management and leadership | Complementary activities: organize delivery and build direction/commitment |
-| 7 | Adapt your leadership response | Diagnostic questions: task, people, urgency, risk, and commitment |
-| 8 | Trust, accountability, and learning | Psychological safety alongside clear standards and follow-through |
-| 9 | Communicate for action | Purpose, priority, action, timing, support, and check-back |
-| 10 | Listen to understand | Ask, paraphrase, clarify, summarize, and confirm |
-| 11 | SBI feedback | Situation, Behavior, Impact, followed by inquiry |
-| 12 | Prepare a difficult conversation | Purpose, facts, perspective, impact, agreement, and follow-up |
-| 13 | A structured decision process | Define, separate evidence, generate options, compare, decide, implement, review |
-| 14 | Common judgment traps | Availability, anchoring, representativeness, and overconfidence |
-| 15 | Choose the right participation level | Decide and explain; consult then decide; decide together; delegate within guardrails |
-| 16 | Integrated project recovery simulation | Roles, decision brief, expected outputs, and timing |
-| 17 | 30-day leadership action plan | Behavior, first action, evidence, support, and review date |
-| 18 | Commitments and close | Post-assessment, key takeaways, and next steps |
+| Slide | Title                                  | Main content / visual suggestion                                                     |
+| ----: | -------------------------------------- | ------------------------------------------------------------------------------------ |
+|     1 | Leadership Development Program         | Program title, <brand-taglines>brand tagline</brand-taglines>, facilitator, and date |
+|     2 | Why leadership matters in the middle   | Diagram showing the middle manager connecting direction, peers, and teams            |
+|     3 | Program outcomes and three-day journey | Leadership → Communication → Decision-making pathway                                 |
+|     4 | Learning agreements                    | Six group agreements from the facilitator preparation section                        |
+|     5 | The middle manager's leadership role   | Upward, across, and downward responsibilities                                        |
+|     6 | Management and leadership              | Complementary activities: organize delivery and build direction/commitment           |
+|     7 | Adapt your leadership response         | Diagnostic questions: task, people, urgency, risk, and commitment                    |
+|     8 | Trust, accountability, and learning    | Psychological safety alongside clear standards and follow-through                    |
+|     9 | Communicate for action                 | Purpose, priority, action, timing, support, and check-back                           |
+|    10 | Listen to understand                   | Ask, paraphrase, clarify, summarize, and confirm                                     |
+|    11 | SBI feedback                           | Situation, Behavior, Impact, followed by inquiry                                     |
+|    12 | Prepare a difficult conversation       | Purpose, facts, perspective, impact, agreement, and follow-up                        |
+|    13 | A structured decision process          | Define, separate evidence, generate options, compare, decide, implement, review      |
+|    14 | Common judgment traps                  | Availability, anchoring, representativeness, and overconfidence                      |
+|    15 | Choose the right participation level   | Decide and explain; consult then decide; decide together; delegate within guardrails |
+|    16 | Integrated project recovery simulation | Roles, decision brief, expected outputs, and timing                                  |
+|    17 | 30-day leadership action plan          | Behavior, first action, evidence, support, and review date                           |
+|    18 | Commitments and close                  | Post-assessment, key takeaways, and next steps                                       |
 
 ---
 
@@ -911,27 +911,27 @@ The references below are the sources used to curate the learning content. They a
 
 Center for Creative Leadership. (2025, August 19). Use Situation-Behavior-Impact (SBI) to understand intent. https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/
 
-Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
+Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
 
-Fisher, R., Ury, W., & Patton, B. (2011). *Getting to yes: Negotiating agreement without giving in* (3rd ed.). Penguin Books. https://catalog.wake.gov/Record/687953
+Fisher, R., Ury, W., & Patton, B. (2011). _Getting to yes: Negotiating agreement without giving in_ (3rd ed.). Penguin Books. https://catalog.wake.gov/Record/687953
 
-Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
 
-Heifetz, R. A., Grashow, A., & Linsky, M. (2009). *The practice of adaptive leadership: Tools and tactics for changing your organization and the world*. Harvard Business Press. https://store.hbr.org/product/the-practice-of-adaptive-leadership-tools-and-tactics-for-changing-your-organization-and-the-world/5764
+Heifetz, R. A., Grashow, A., & Linsky, M. (2009). _The practice of adaptive leadership: Tools and tactics for changing your organization and the world_. Harvard Business Press. https://store.hbr.org/product/the-practice-of-adaptive-leadership-tools-and-tactics-for-changing-your-organization-and-the-world/5764
 
-Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist, 64*(6), 515–526. https://doi.org/10.1037/a0016755
+Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. _American Psychologist, 64_(6), 515–526. https://doi.org/10.1037/a0016755
 
-Northouse, P. G. (2021). *Leadership: Theory and practice* (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
+Northouse, P. G. (2021). _Leadership: Theory and practice_ (9th ed.). SAGE Publications. https://www.harvard.com/book/9781544397566
 
-Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? *Small Group Research, 36*(5), 555–599. https://doi.org/10.1177/1046496405277134
+Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a “Big Five” in teamwork? _Small Group Research, 36_(5), 555–599. https://doi.org/10.1177/1046496405277134
 
-Stone, D., Patton, B., & Heen, S. (2010). *Difficult conversations: How to discuss what matters most* (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
+Stone, D., Patton, B., & Heen, S. (2010). _Difficult conversations: How to discuss what matters most_ (2nd ed.). Penguin Books. https://www.harvard.com/book/9780143118442
 
-Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science, 185*(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
+Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. _Science, 185_(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
 
-Vroom, V. H., & Jago, A. G. (2007). The role of the situation in leadership. *American Psychologist, 62*(1), 17–24. https://doi.org/10.1037/0003-066X.62.1.17
+Vroom, V. H., & Jago, A. G. (2007). The role of the situation in leadership. _American Psychologist, 62_(1), 17–24. https://doi.org/10.1037/0003-066X.62.1.17
 
-Yukl, G. A., & Gardner, W. L. (2020). *Leadership in organizations* (9th ed.). Pearson. https://www.pearson.com/en-us/subject-catalog/p/leadership-in-organizations/P200000006445
+Yukl, G. A., & Gardner, W. L. (2020). _Leadership in organizations_ (9th ed.). Pearson. https://www.pearson.com/en-us/subject-catalog/p/leadership-in-organizations/P200000006445
 
 ---
 

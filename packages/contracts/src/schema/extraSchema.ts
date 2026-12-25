@@ -6,13 +6,11 @@ import { ModuleAssessmentSchema } from "./testSchema";
 export const ProgramOverviewSchema = z.strictObject({
   introduction: z.string().min(20),
 
-  learningObjectives: z.array(
-    z.string().min(5)
-  ).min(1),
+  learningObjectives: z.array(z.string().min(5)).min(1),
 
   learningApproach: z.string().min(10),
 
-  requirements: z.array(z.string())
+  requirements: z.array(z.string()),
 });
 
 export const SyllabusDaySchema = z.strictObject({
@@ -22,21 +20,19 @@ export const SyllabusDaySchema = z.strictObject({
 
   mainSubModules: z.array(z.string()).min(1),
 
-  keyOutputs: z.array(z.string()).min(1)
+  keyOutputs: z.array(z.string()).min(1),
 });
 
 export const TimetableSessionSchema = z.strictObject({
   dayNumber: z.number().int().positive(),
 
-  startTime: z.string()
-    .regex(/^([01]\d|2[0-3]):[0-5]\d$/),
+  startTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/),
 
-  endTime: z.string()
-    .regex(/^([01]\d|2[0-3]):[0-5]\d$/),
+  endTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/),
 
   session: z.string().min(3),
 
-  contentAndMethod: z.string().min(5)
+  contentAndMethod: z.string().min(5),
 });
 
 export const FinalTestSchema = z.strictObject({
@@ -48,7 +44,7 @@ export const FinalTestSchema = z.strictObject({
 
   deliverables: z.array(z.string()),
 
-  assessmentCriteria: z.array(z.string())
+  assessmentCriteria: z.array(z.string()),
 });
 
 export const FacilitatorSuggestionsSchema = z.strictObject({
@@ -56,18 +52,17 @@ export const FacilitatorSuggestionsSchema = z.strictObject({
 
   materialsToPrepare: z.array(z.string()),
 
-  presentationGuidance: z.array(z.string())
+  presentationGuidance: z.array(z.string()),
 });
 
 export const CustomizationGuideSchema = z.strictObject({
   editableFields: z.array(
     z.strictObject({
-      tag: z.string()
-        .regex(/^editable-[a-z0-9-]+$/),
+      tag: z.string().regex(/^editable-[a-z0-9-]+$/),
 
-      description: z.string()
-    })
+      description: z.string(),
+    }),
   ),
 
-  reviewGuidelines: z.array(z.string())
+  reviewGuidelines: z.array(z.string()),
 });

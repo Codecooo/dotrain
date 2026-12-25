@@ -1,24 +1,24 @@
 import z from "zod";
 import { FinalTestSchema } from "./testSchema";
 import { TrainingModuleSchema } from "./moduleSchema";
-import { ProgramOverviewSchema, SyllabusDaySchema, TimetableSessionSchema, FacilitatorSuggestionsSchema, CustomizationGuideSchema } from "./extraSchema";
+import {
+  ProgramOverviewSchema,
+  SyllabusDaySchema,
+  TimetableSessionSchema,
+  FacilitatorSuggestionsSchema,
+  CustomizationGuideSchema,
+} from "./extraSchema";
 
 export const TrainingDocumentSchema = z.strictObject({
   title: z.string(),
 
   programOverview: ProgramOverviewSchema,
 
-  syllabus: z.array(
-    SyllabusDaySchema
-  ).min(1),
+  syllabus: z.array(SyllabusDaySchema).min(1),
 
-  timetable: z.array(
-    TimetableSessionSchema
-  ).min(1),
+  timetable: z.array(TimetableSessionSchema).min(1),
 
-  modules: z.array(
-    TrainingModuleSchema
-  ).min(1),
+  modules: z.array(TrainingModuleSchema).min(1),
 
   finalTest: FinalTestSchema,
 
@@ -27,14 +27,12 @@ export const TrainingDocumentSchema = z.strictObject({
   closing: z.strictObject({
     summary: z.string(),
 
-    congratulationsMessage: z.string()
+    congratulationsMessage: z.string(),
   }),
 
   facilitatorSuggestions: FacilitatorSuggestionsSchema,
 
-  customizationGuide: CustomizationGuideSchema
+  customizationGuide: CustomizationGuideSchema,
 });
 
-export type TrainingDocument = z.infer<
-  typeof TrainingDocumentSchema
->;
+export type TrainingDocument = z.infer<typeof TrainingDocumentSchema>;

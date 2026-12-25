@@ -1,6 +1,6 @@
-import { z } from 'zod';
-import { ReferenceSchema } from './referenceSchema';
-import { ModuleAssessmentSchema } from './testSchema';
+import { z } from "zod";
+import { ReferenceSchema } from "./referenceSchema";
+import { ModuleAssessmentSchema } from "./testSchema";
 
 const ContentSectionSchema = z.strictObject({
   heading: z.string().min(1),
@@ -9,9 +9,10 @@ const ContentSectionSchema = z.strictObject({
 
   editable: z.boolean(),
 
-  editableTag: z.string()
+  editableTag: z
+    .string()
     .regex(/^editable-[a-z0-9-]+$/)
-    .nullable()
+    .nullable(),
 });
 
 const ActivitySchema = z.strictObject({
@@ -19,41 +20,29 @@ const ActivitySchema = z.strictObject({
 
   instructions: z.string().min(10),
 
-  durationMinutes: z.number()
-    .int()
-    .positive()
+  durationMinutes: z.number().int().positive(),
 });
-
 
 const ImageBriefSchema = z.strictObject({
   description: z.string().min(10),
 
   altText: z.string().min(5),
 
-  placementHint: z.string().min(3)
+  placementHint: z.string().min(3),
 });
-
 
 export const SubModuleSchema = z.strictObject({
   title: z.string().min(3),
 
-  durationMinutes: z.number()
-    .int()
-    .positive(),
+  durationMinutes: z.number().int().positive(),
 
-  learningObjectives: z.array(
-    z.string().min(5)
-  ).min(1),
+  learningObjectives: z.array(z.string().min(5)).min(1),
 
-  contentSections: z.array(
-    ContentSectionSchema
-  ).min(1),
+  contentSections: z.array(ContentSectionSchema).min(1),
 
-  activities: z.array(
-    ActivitySchema
-  ),
+  activities: z.array(ActivitySchema),
 
-  imageBrief: ImageBriefSchema
+  imageBrief: ImageBriefSchema,
 });
 
 export const TrainingModuleSchema = z.strictObject({
@@ -61,13 +50,9 @@ export const TrainingModuleSchema = z.strictObject({
 
   title: z.string().min(3),
 
-  references: z.array(
-    ReferenceSchema
-  ),
+  references: z.array(ReferenceSchema),
 
-  subModules: z.array(
-    SubModuleSchema
-  ).min(1),
+  subModules: z.array(SubModuleSchema).min(1),
 
-  assessment: ModuleAssessmentSchema
+  assessment: ModuleAssessmentSchema,
 });

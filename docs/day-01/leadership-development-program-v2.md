@@ -39,12 +39,12 @@ By the end of the program, participants will be able to:
 
 The learning design uses short facilitator inputs followed by application. Participants should spend substantial time practising rather than only listening to presentations.
 
-| Method | Suggested proportion | Purpose |
-|---|---:|---|
-| Facilitator input and guided discussion | 30% | Introduce concepts, models, and practical tools |
-| Group exercises and case work | 35% | Apply tools to realistic management situations |
-| Individual reflection and planning | 15% | Connect learning to each participant's role |
-| Role practice, simulation, and peer feedback | 20% | Demonstrate observable skills and receive feedback |
+| Method                                       | Suggested proportion | Purpose                                            |
+| -------------------------------------------- | -------------------: | -------------------------------------------------- |
+| Facilitator input and guided discussion      |                  30% | Introduce concepts, models, and practical tools    |
+| Group exercises and case work                |                  35% | Apply tools to realistic management situations     |
+| Individual reflection and planning           |                  15% | Connect learning to each participant's role        |
+| Role practice, simulation, and peer feedback |                  20% | Demonstrate observable skills and receive feedback |
 
 ### 1.3 Participant Grouping
 
@@ -69,11 +69,11 @@ Do not insert confidential company data, personal employee information, or ident
 
 ### 2.1 Three-Day Overview
 
-| Day | Theme | Main sub-modules | Key outputs |
-|---|---|---|---|
-| Day 1 | Leading People and Teams | The middle manager's leadership role; credible leadership behaviours; trust, alignment, and team learning | Personal leadership snapshot; team-alignment map; leadership commitment |
-| Day 2 | Communication for Performance | Communication with intent; active listening and questioning; feedback; difficult conversations and meeting clarity | Stakeholder message map; SBI feedback practice; conversation plan |
-| Day 3 | Practical Decision-Making | Decision framing; evidence and options; participation and decision rights; execution and review | Decision matrix; group decision; integrated 30-day action plan |
+| Day   | Theme                         | Main sub-modules                                                                                                   | Key outputs                                                             |
+| ----- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Day 1 | Leading People and Teams      | The middle manager's leadership role; credible leadership behaviours; trust, alignment, and team learning          | Personal leadership snapshot; team-alignment map; leadership commitment |
+| Day 2 | Communication for Performance | Communication with intent; active listening and questioning; feedback; difficult conversations and meeting clarity | Stakeholder message map; SBI feedback practice; conversation plan       |
+| Day 3 | Practical Decision-Making     | Decision framing; evidence and options; participation and decision rights; execution and review                    | Decision matrix; group decision; integrated 30-day action plan          |
 
 ### 2.2 Detailed Daily Timetable
 
@@ -81,52 +81,52 @@ The timetable below assumes a 09:00–16:30 training day. The facilitator may ad
 
 #### Day 1 — Leading People and Teams
 
-| Time | Session | Content and method |
-|---|---|---|
-| 09:00–09:30 | Welcome and orientation | Introductions, expectations, learning outcomes, baseline self-check, and working agreements |
-| 09:30–10:15 | Module 1A: The middle manager as leader | The role of middle management; translating priorities into team outcomes; leadership versus task administration |
-| 10:15–10:30 | Break |  |
-| 10:30–11:30 | Module 1B: Credible leadership behaviours | Leading by example, setting direction, enabling contribution, recognizing progress, and emotional self-awareness |
-| 11:30–12:30 | Group Activity 1: Leadership moments map | Groups analyze a management scenario and identify behaviours that increase or reduce trust and ownership |
-| 12:30–13:30 | Lunch |  |
-| 13:30–14:15 | Module 2A: Building alignment and accountability | Translating goals into outcomes, roles, decision boundaries, and review routines |
-| 14:15–15:00 | Group Activity 2: Team-alignment challenge | Groups turn a broad organizational priority into a team execution map |
-| 15:00–15:15 | Break |  |
-| 15:15–16:00 | Module 2B: Trust and team learning | Psychological safety, constructive challenge, asking for input, and responding to mistakes as learning opportunities |
-| 16:00–16:30 | Reflection and close | Individual leadership snapshot, peer discussion, and Day 1 learning review |
+| Time        | Session                                          | Content and method                                                                                                   |
+| ----------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| 09:00–09:30 | Welcome and orientation                          | Introductions, expectations, learning outcomes, baseline self-check, and working agreements                          |
+| 09:30–10:15 | Module 1A: The middle manager as leader          | The role of middle management; translating priorities into team outcomes; leadership versus task administration      |
+| 10:15–10:30 | Break                                            |                                                                                                                      |
+| 10:30–11:30 | Module 1B: Credible leadership behaviours        | Leading by example, setting direction, enabling contribution, recognizing progress, and emotional self-awareness     |
+| 11:30–12:30 | Group Activity 1: Leadership moments map         | Groups analyze a management scenario and identify behaviours that increase or reduce trust and ownership             |
+| 12:30–13:30 | Lunch                                            |                                                                                                                      |
+| 13:30–14:15 | Module 2A: Building alignment and accountability | Translating goals into outcomes, roles, decision boundaries, and review routines                                     |
+| 14:15–15:00 | Group Activity 2: Team-alignment challenge       | Groups turn a broad organizational priority into a team execution map                                                |
+| 15:00–15:15 | Break                                            |                                                                                                                      |
+| 15:15–16:00 | Module 2B: Trust and team learning               | Psychological safety, constructive challenge, asking for input, and responding to mistakes as learning opportunities |
+| 16:00–16:30 | Reflection and close                             | Individual leadership snapshot, peer discussion, and Day 1 learning review                                           |
 
 #### Day 2 — Communication for Performance
 
-| Time | Session | Content and method |
-|---|---|---|
-| 09:00–09:15 | Recap and energizer | Retrieval practice from Day 1 and participant questions |
-| 09:15–10:15 | Module 3A: Communicating with intent | Purpose, audience, key message, supporting evidence, channel, and required action |
-| 10:15–10:30 | Break |  |
-| 10:30–11:30 | Module 3B: Listening and questioning | Listening without premature judgment, paraphrasing, clarifying, and open questions |
-| 11:30–12:30 | Group Activity 3: Listening triads | Participants rotate through speaker, listener, and observer roles using a workplace scenario |
-| 12:30–13:30 | Lunch |  |
-| 13:30–14:15 | Module 4A: Feedback that supports performance | SBI: Situation, Behavior, Impact; separating observable behaviour from assumptions |
-| 14:15–15:00 | Group Activity 4: Feedback practice | Paired role practice with observer feedback and a second attempt |
-| 15:00–15:15 | Break |  |
+| Time        | Session                                                | Content and method                                                                                                  |
+| ----------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| 09:00–09:15 | Recap and energizer                                    | Retrieval practice from Day 1 and participant questions                                                             |
+| 09:15–10:15 | Module 3A: Communicating with intent                   | Purpose, audience, key message, supporting evidence, channel, and required action                                   |
+| 10:15–10:30 | Break                                                  |                                                                                                                     |
+| 10:30–11:30 | Module 3B: Listening and questioning                   | Listening without premature judgment, paraphrasing, clarifying, and open questions                                  |
+| 11:30–12:30 | Group Activity 3: Listening triads                     | Participants rotate through speaker, listener, and observer roles using a workplace scenario                        |
+| 12:30–13:30 | Lunch                                                  |                                                                                                                     |
+| 13:30–14:15 | Module 4A: Feedback that supports performance          | SBI: Situation, Behavior, Impact; separating observable behaviour from assumptions                                  |
+| 14:15–15:00 | Group Activity 4: Feedback practice                    | Paired role practice with observer feedback and a second attempt                                                    |
+| 15:00–15:15 | Break                                                  |                                                                                                                     |
 | 15:15–16:00 | Module 4B: Difficult conversations and meeting clarity | Preparing for a conversation, exploring the other person's view, agreeing actions, and closing with clear ownership |
-| 16:00–16:30 | Reflection and close | Personal communication improvement commitment and Day 2 review |
+| 16:00–16:30 | Reflection and close                                   | Personal communication improvement commitment and Day 2 review                                                      |
 
 #### Day 3 — Practical Decision-Making
 
-| Time | Session | Content and method |
-|---|---|---|
-| 09:00–09:15 | Recap and energizer | Retrieval practice from Day 2 and participant questions |
-| 09:15–10:15 | Module 5A: Framing management decisions | Distinguishing symptoms from problems, defining the decision, constraints, urgency, and success criteria |
-| 10:15–10:30 | Break |  |
-| 10:30–11:30 | Module 5B: Evidence, options, and trade-offs | Using organizational data, professional expertise, stakeholder perspectives, and research evidence; comparing options |
-| 11:30–12:30 | Group Activity 5: Decision matrix lab | Groups evaluate options for a realistic operational management scenario |
-| 12:30–13:30 | Lunch |  |
-| 13:30–14:15 | Module 6: Participation and decision execution | Choosing who to involve, clarifying decision ownership, communicating rationale, and setting review points |
-| 14:15–15:00 | Group Activity 6: Participative decision simulation | Groups make a time-bound decision and explain how they selected the level of participation |
-| 15:00–15:15 | Break |  |
-| 15:15–16:00 | Capstone: The manager's integrated challenge | Groups combine leadership, communication, and decision-making in one scenario and present their approach |
-| 16:00–16:20 | Assessment and 30-day action plan | Post-course knowledge check, personal commitments, and peer accountability |
-| 16:20–16:30 | Closing | Key takeaways, congratulations, and next steps |
+| Time        | Session                                             | Content and method                                                                                                    |
+| ----------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| 09:00–09:15 | Recap and energizer                                 | Retrieval practice from Day 2 and participant questions                                                               |
+| 09:15–10:15 | Module 5A: Framing management decisions             | Distinguishing symptoms from problems, defining the decision, constraints, urgency, and success criteria              |
+| 10:15–10:30 | Break                                               |                                                                                                                       |
+| 10:30–11:30 | Module 5B: Evidence, options, and trade-offs        | Using organizational data, professional expertise, stakeholder perspectives, and research evidence; comparing options |
+| 11:30–12:30 | Group Activity 5: Decision matrix lab               | Groups evaluate options for a realistic operational management scenario                                               |
+| 12:30–13:30 | Lunch                                               |                                                                                                                       |
+| 13:30–14:15 | Module 6: Participation and decision execution      | Choosing who to involve, clarifying decision ownership, communicating rationale, and setting review points            |
+| 14:15–15:00 | Group Activity 6: Participative decision simulation | Groups make a time-bound decision and explain how they selected the level of participation                            |
+| 15:00–15:15 | Break                                               |                                                                                                                       |
+| 15:15–16:00 | Capstone: The manager's integrated challenge        | Groups combine leadership, communication, and decision-making in one scenario and present their approach              |
+| 16:00–16:20 | Assessment and 30-day action plan                   | Post-course knowledge check, personal commitments, and peer accountability                                            |
+| 16:20–16:30 | Closing                                             | Key takeaways, congratulations, and next steps                                                                        |
 
 ---
 
@@ -136,8 +136,8 @@ The timetable below assumes a 09:00–16:30 training day. The facilitator may ad
 
 ### References and Bibliography
 
-- Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
-- Kouzes, J. M., & Posner, B. Z. (2017). *The leadership challenge: How to make extraordinary things happen in organizations* (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
+- Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+- Kouzes, J. M., & Posner, B. Z. (2017). _The leadership challenge: How to make extraordinary things happen in organizations_ (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
 
 ### Learning Objectives
 
@@ -227,8 +227,8 @@ Complete the following statements:
 
 ### References and Bibliography
 
-- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
-- Kouzes, J. M., & Posner, B. Z. (2017). *The leadership challenge: How to make extraordinary things happen in organizations* (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
+- Kouzes, J. M., & Posner, B. Z. (2017). _The leadership challenge: How to make extraordinary things happen in organizations_ (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
 
 ### Learning Objectives
 
@@ -312,9 +312,9 @@ A manager can use a short check-in structure:
 
 ### References and Bibliography
 
-- Center for Creative Leadership. (n.d.). *Active listening: Using listening skills to coach others*. https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/
-- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
-- Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+- Center for Creative Leadership. (n.d.). _Active listening: Using listening skills to coach others_. https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
+- Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
 
 ### Learning Objectives
 
@@ -397,8 +397,8 @@ Useful open questions include:
 
 ### References and Bibliography
 
-- Center for Creative Leadership. (n.d.). *SBI feedback model: A quick win to improve talent conversations and development*. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
-- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
+- Center for Creative Leadership. (n.d.). _SBI feedback model: A quick win to improve talent conversations and development_. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
 
 ### Learning Objectives
 
@@ -494,8 +494,8 @@ A meeting should have a clear purpose: to inform, discuss, solve a problem, or m
 
 ### References and Bibliography
 
-- Barends, E., & Rousseau, D. M. (2018). *Evidence-based management: How to use evidence to make better organizational decisions*. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
-- Vroom, V. H., & Jago, A. G. (1988). *The new leadership: Managing participation in organizations*. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
+- Barends, E., & Rousseau, D. M. (2018). _Evidence-based management: How to use evidence to make better organizational decisions_. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
+- Vroom, V. H., & Jago, A. G. (1988). _The new leadership: Managing participation in organizations_. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
 
 ### Learning Objectives
 
@@ -549,14 +549,14 @@ Possible criteria include:
 
 A simple decision matrix can make trade-offs visible. Agree on criteria and weights before scoring options. Scores are aids to structured discussion, not substitutes for judgment or reliable evidence.
 
-| Criteria | Weight (1–5) | Option A (1–5) | Option B (1–5) | Option C (1–5) |
-|---|---:|---:|---:|---:|
-| Expected impact | `<weight>` | `<score>` | `<score>` | `<score>` |
-| Feasibility | `<weight>` | `<score>` | `<score>` | `<score>` |
-| Time to implement | `<weight>` | `<score>` | `<score>` | `<score>` |
-| Risk | `<weight>` | `<score>` | `<score>` | `<score>` |
-| Stakeholder impact | `<weight>` | `<score>` | `<score>` | `<score>` |
-| **Weighted total** |  | `<total>` | `<total>` | `<total>` |
+| Criteria           | Weight (1–5) | Option A (1–5) | Option B (1–5) | Option C (1–5) |
+| ------------------ | -----------: | -------------: | -------------: | -------------: |
+| Expected impact    |   `<weight>` |      `<score>` |      `<score>` |      `<score>` |
+| Feasibility        |   `<weight>` |      `<score>` |      `<score>` |      `<score>` |
+| Time to implement  |   `<weight>` |      `<score>` |      `<score>` |      `<score>` |
+| Risk               |   `<weight>` |      `<score>` |      `<score>` |      `<score>` |
+| Stakeholder impact |   `<weight>` |      `<score>` |      `<score>` |      `<score>` |
+| **Weighted total** |              |      `<total>` |      `<total>` |      `<total>` |
 
 The facilitator should remind participants that the numerical result is only as useful as the criteria, evidence, and assumptions behind it.
 
@@ -594,8 +594,8 @@ The facilitator should remind participants that the numerical result is only as 
 
 ### References and Bibliography
 
-- Vroom, V. H., & Jago, A. G. (1988). *The new leadership: Managing participation in organizations*. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
-- Barends, E., & Rousseau, D. M. (2018). *Evidence-based management: How to use evidence to make better organizational decisions*. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
+- Vroom, V. H., & Jago, A. G. (1988). _The new leadership: Managing participation in organizations_. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
+- Barends, E., & Rousseau, D. M. (2018). _Evidence-based management: How to use evidence to make better organizational decisions_. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
 
 ### Learning Objectives
 
@@ -674,11 +674,11 @@ A sound decision can still fail if people do not understand it or its implementa
 
 ### References and Bibliography
 
-- Barends, E., & Rousseau, D. M. (2018). *Evidence-based management: How to use evidence to make better organizational decisions*. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
-- Center for Creative Leadership. (n.d.). *SBI feedback model: A quick win to improve talent conversations and development*. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
-- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
-- Kouzes, J. M., & Posner, B. Z. (2017). *The leadership challenge: How to make extraordinary things happen in organizations* (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
-- Vroom, V. H., & Jago, A. G. (1988). *The new leadership: Managing participation in organizations*. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
+- Barends, E., & Rousseau, D. M. (2018). _Evidence-based management: How to use evidence to make better organizational decisions_. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
+- Center for Creative Leadership. (n.d.). _SBI feedback model: A quick win to improve talent conversations and development_. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
+- Kouzes, J. M., & Posner, B. Z. (2017). _The leadership challenge: How to make extraordinary things happen in organizations_ (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
+- Vroom, V. H., & Jago, A. G. (1988). _The new leadership: Managing participation in organizations_. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
 
 ### Learning Objectives
 
@@ -703,13 +703,13 @@ Each group prepares a practical response covering:
 
 ### Presentation Review Criteria
 
-| Criterion | Strong evidence |
-|---|---|
-| Leadership | Clear purpose, respectful accountability, and meaningful team involvement |
-| Communication | Audience-appropriate messages, listening, and clear action requests |
+| Criterion        | Strong evidence                                                                       |
+| ---------------- | ------------------------------------------------------------------------------------- |
+| Leadership       | Clear purpose, respectful accountability, and meaningful team involvement             |
+| Communication    | Audience-appropriate messages, listening, and clear action requests                   |
 | Decision quality | Clear decision frame, evidence and assumptions, feasible alternatives, and trade-offs |
-| Execution | Named owners, realistic milestones, risk review, and follow-up |
-| Integration | Leadership, communication, and decision-making reinforce one another |
+| Execution        | Named owners, realistic milestones, risk review, and follow-up                        |
+| Integration      | Leadership, communication, and decision-making reinforce one another                  |
 
 **Expected output:** A one-page management response plan and a short group presentation.
 
@@ -719,12 +719,12 @@ Each group prepares a practical response covering:
 
 ## 4.1 Assessment Plan
 
-| Stage | Method | What is assessed |
-|---|---|---|
-| Before or at the start | Leadership and skills self-check | Participant confidence and priority development areas |
+| Stage                  | Method                                 | What is assessed                                                              |
+| ---------------------- | -------------------------------------- | ----------------------------------------------------------------------------- |
+| Before or at the start | Leadership and skills self-check       | Participant confidence and priority development areas                         |
 | Throughout the program | Exercise observation and peer feedback | Observable application of leadership, listening, feedback, and decision tools |
-| End of Day 3 | 10-question knowledge test | Understanding of the principal concepts and tools |
-| End of Day 3 | 30-day action plan | Transfer of learning into a specific workplace commitment |
+| End of Day 3           | 10-question knowledge test             | Understanding of the principal concepts and tools                             |
+| End of Day 3           | 30-day action plan                     | Transfer of learning into a specific workplace commitment                     |
 
 ### 4.2 Suggested Skills Self-Check
 
@@ -777,38 +777,38 @@ D. Avoiding data when it challenges an initial assumption
 
 ## Part B — Fill in the Blank
 
-**5. In SBI feedback, the three stages are Situation, __________, and Impact.**
+**5. In SBI feedback, the three stages are Situation, \__________, and Impact.**
 
 **6. Before comparing options, a manager should define the decision question and the __________ used to assess success.**
 
-**7. At the end of a meeting, actions should have a clear owner and __________.**
+**7. At the end of a meeting, actions should have a clear owner and \__________.**
 
 ## Part C — Matching
 
 Match each concept in Column A with the best description in Column B. Write the correct letter beside each number.
 
-| No. | Column A |  | Letter | Column B |
-|---:|---|---|:---:|---|
-| **8** | Active listening |  | A | A shared belief that the team is safe for interpersonal risk-taking |
-| **9** | Psychological safety |  | B | Giving attention, clarifying meaning, paraphrasing, and summarizing |
-| **10** | Decision matrix |  | C | Comparing alternatives against agreed criteria |
+|    No. | Column A             |     | Letter | Column B                                                            |
+| -----: | -------------------- | --- | :----: | ------------------------------------------------------------------- |
+|  **8** | Active listening     |     |   A    | A shared belief that the team is safe for interpersonal risk-taking |
+|  **9** | Psychological safety |     |   B    | Giving attention, clarifying meaning, paraphrasing, and summarizing |
+| **10** | Decision matrix      |     |   C    | Comparing alternatives against agreed criteria                      |
 
 ---
 
 ## 5.1 Answer Key and Rationale
 
-| Question | Correct answer | Rationale |
-|---:|---|---|
-| 1 | B | Middle managers connect organizational direction with team execution and coordination. |
-| 2 | C | In SBI, Behavior describes the observable action or conduct. |
-| 3 | C | Psychological safety supports speaking up and learning; it does not remove standards or accountability. |
-| 4 | C | Evidence-informed management considers multiple sources rather than relying on a single opinion. |
-| 5 | Behavior | SBI stands for Situation, Behavior, and Impact. |
-| 6 | Criteria | Explicit criteria make comparisons more transparent and consistent. |
-| 7 | Deadline / due date | Actions require a named owner and a time for completion or review. |
-| 8 | B | Active listening includes attention, clarification, paraphrasing, and summarizing. |
-| 9 | A | Psychological safety concerns the team's shared belief that interpersonal risk-taking is safe. |
-| 10 | C | A decision matrix compares alternatives against agreed criteria. |
+| Question | Correct answer      | Rationale                                                                                               |
+| -------: | ------------------- | ------------------------------------------------------------------------------------------------------- |
+|        1 | B                   | Middle managers connect organizational direction with team execution and coordination.                  |
+|        2 | C                   | In SBI, Behavior describes the observable action or conduct.                                            |
+|        3 | C                   | Psychological safety supports speaking up and learning; it does not remove standards or accountability. |
+|        4 | C                   | Evidence-informed management considers multiple sources rather than relying on a single opinion.        |
+|        5 | Behavior            | SBI stands for Situation, Behavior, and Impact.                                                         |
+|        6 | Criteria            | Explicit criteria make comparisons more transparent and consistent.                                     |
+|        7 | Deadline / due date | Actions require a named owner and a time for completion or review.                                      |
+|        8 | B                   | Active listening includes attention, clarification, paraphrasing, and summarizing.                      |
+|        9 | A                   | Psychological safety concerns the team's shared belief that interpersonal risk-taking is safe.          |
+|       10 | C                   | A decision matrix compares alternatives against agreed criteria.                                        |
 
 **Suggested scoring:** 1 point per question; 10 points total. A suggested learning benchmark is 8/10. Use incorrect answers to identify topics for clarification rather than as a performance rating of participants.
 
@@ -818,11 +818,11 @@ Match each concept in Column A with the best description in Column B. Write the 
 
 Each participant completes this plan before leaving the workshop.
 
-| Focus area | My specific action | When I will practise it | Evidence of progress | Accountability partner |
-|---|---|---|---|---|
-| Leadership | `<leadership-action>` | `<date-or-situation>` | `<observable-evidence>` | `<partner>` |
-| Communication | `<communication-action>` | `<date-or-situation>` | `<observable-evidence>` | `<partner>` |
-| Decision-making | `<decision-action>` | `<date-or-situation>` | `<observable-evidence>` | `<partner>` |
+| Focus area      | My specific action       | When I will practise it | Evidence of progress    | Accountability partner |
+| --------------- | ------------------------ | ----------------------- | ----------------------- | ---------------------- |
+| Leadership      | `<leadership-action>`    | `<date-or-situation>`   | `<observable-evidence>` | `<partner>`            |
+| Communication   | `<communication-action>` | `<date-or-situation>`   | `<observable-evidence>` | `<partner>`            |
+| Decision-making | `<decision-action>`      | `<date-or-situation>`   | `<observable-evidence>` | `<partner>`            |
 
 ### Follow-Up Review
 
@@ -876,29 +876,29 @@ At the end of 30 days, participants should review:
 
 ## 7.4 Suggested Slide Deck Structure
 
-| Day | Suggested presentation sections |
-|---|---|
-| Day 1 | Program outcomes; middle manager's role; leadership behaviours; alignment; trust and team learning; activity instructions; reflection |
-| Day 2 | Communication purpose and audience; listening; questioning; SBI feedback; difficult conversations; meeting actions; practice instructions |
+| Day   | Suggested presentation sections                                                                                                             |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Day 1 | Program outcomes; middle manager's role; leadership behaviours; alignment; trust and team learning; activity instructions; reflection       |
+| Day 2 | Communication purpose and audience; listening; questioning; SBI feedback; difficult conversations; meeting actions; practice instructions   |
 | Day 3 | Decision framing; evidence sources; option evaluation; participation; decision roles; capstone instructions; action planning and assessment |
 
 ---
 
 # 8. Consolidated References
 
-Barends, E., & Rousseau, D. M. (2018). *Evidence-based management: How to use evidence to make better organizational decisions*. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
+Barends, E., & Rousseau, D. M. (2018). _Evidence-based management: How to use evidence to make better organizational decisions_. Kogan Page. https://www.koganpage.com/hr-learning-development/evidence-based-management-9780749483746
 
-Center for Creative Leadership. (n.d.). *Active listening: Using listening skills to coach others*. https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/
+Center for Creative Leadership. (n.d.). _Active listening: Using listening skills to coach others_. https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/
 
-Center for Creative Leadership. (n.d.). *SBI feedback model: A quick win to improve talent conversations and development*. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
+Center for Creative Leadership. (n.d.). _SBI feedback model: A quick win to improve talent conversations and development_. https://www.ccl.org/articles/leading-effectively-article/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/
 
-Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999
+Edmondson, A. (1999). Psychological safety and learning behavior in work teams. _Administrative Science Quarterly, 44_(2), 350–383. https://doi.org/10.2307/2666999
 
-Goleman, D. (1998). What makes a leader? *Harvard Business Review, 76*(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
+Goleman, D. (1998). What makes a leader? _Harvard Business Review, 76_(6), 93–102. https://pubmed.ncbi.nlm.nih.gov/10187249/
 
-Kouzes, J. M., & Posner, B. Z. (2017). *The leadership challenge: How to make extraordinary things happen in organizations* (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
+Kouzes, J. M., & Posner, B. Z. (2017). _The leadership challenge: How to make extraordinary things happen in organizations_ (6th ed.). Jossey-Bass. https://www.wiley.com/en-us/The+Leadership+Challenge%3A+How+to+Make+Extraordinary+Things+Happen+in+Organizations%2C+6th+Edition-p-9781119278979
 
-Vroom, V. H., & Jago, A. G. (1988). *The new leadership: Managing participation in organizations*. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
+Vroom, V. H., & Jago, A. G. (1988). _The new leadership: Managing participation in organizations_. Prentice Hall. https://books.google.com/books?id=dHLTAAAAIAAJ
 
 ---
 
@@ -908,4 +908,4 @@ Leadership development is demonstrated through consistent actions: setting clear
 
 **Congratulations on completing the Leadership Development Program.** Participants are encouraged to use their 30-day action plans, seek feedback from colleagues, and continue practising the tools introduced during the workshop.
 
-*Northstar Learning — Corporate Training, Coaching, and Consulting*
+_Northstar Learning — Corporate Training, Coaching, and Consulting_
