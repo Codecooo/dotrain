@@ -10,6 +10,10 @@ import { HumanMessage, SystemMessage } from "langchain";
 import { buildDraftPrompt, TRAINING_SYSTEM_PROMPT } from "../config/prompt";
 import z from "zod";
 import { routeAfterReview } from "./routing";
+import {
+  instructionalDesignerAgent,
+  researchAgent,
+} from "../agents/trainingAgent";
 
 export const validateBrief: GraphNode<typeof TrainingWorkflowState> = async (
   state,
@@ -32,17 +36,29 @@ export const validateBrief: GraphNode<typeof TrainingWorkflowState> = async (
   };
 };
 
-export const researchResources: GraphNode<
-  typeof TrainingWorkflowState
-> = async (state) => {
-  console.log("[researchResources] Searching resources...");
+export const researchResources = async (
+  state: typeof TrainingWorkflowState.State,
+) => {
+  const result = await researchAgent.invoke({
+    messages: [
+      {
+        role: "user",
+        content: `
+          Research relevant information for this training brief:
 
-  const result = await searchTrainingResources.invoke({
-    query: state.brief,
+          ${state.brief}
+
+          Focus on information that can support the
+          development of a practical training curriculum.
+        `,
+      },
+    ],
   });
 
+  const lastMessage = result.messages.at(-1);
+
   return {
-    researchNotes: result,
+    researchNotes: contentToText(lastMessage?.content),
   };
 };
 
@@ -62,28 +78,23 @@ export const calculateSchedule: GraphNode<
   };
 };
 
-export const generateDraft: GraphNode<typeof TrainingWorkflowState> = async (
-  state,
+export const generateDraft = async (
+  state: typeof TrainingWorkflowState.State,
 ) => {
-  const response = await chatModel.invoke([
-    new SystemMessage(TRAINING_SYSTEM_PROMPT),
-    new HumanMessage(
-      buildDraftPrompt({
-        brief: state.brief,
-        totalMinutes: state.totalMinutes,
-        breakMinutes: state.breakMinutes,
-        moduleCount: state.moduleCount,
-        scheduleCalculation: state.scheduleCalculation,
-        researchNotes: state.researchNotes,
-        reviewFeedback: state.reviewFeedback,
-        revisionCount: state.revisionCount,
-      }),
-    ),
-  ]);
+  const result = await instructionalDesignerAgent.invoke({
+    messages: [
+      {
+        role: "user",
+        content: buildDraftPrompt(state),
+      },
+    ],
+  });
+
+  const lastMessage = result.messages.at(-1);
 
   return {
-    draft: response.text,
-    status: "running",
+    draft: contentToText(lastMessage?.content),
+    status: "running" as const,
   };
 };
 
@@ -173,7 +184,6 @@ export const flagForHumanReview: GraphNode<
 export const trainingWorkflow = new StateGraph(TrainingWorkflowState)
   .addNode("validateBrief", validateBrief)
   .addNode("researchResources", researchResources)
-  .addNode("calculateSchedule", calculateSchedule)
   .addNode("generateDraft", generateDraft)
   .addNode("reviewDraft", reviewDraft)
   .addNode("reviseDraft", reviseDraft)
@@ -183,8 +193,7 @@ export const trainingWorkflow = new StateGraph(TrainingWorkflowState)
   // Main workflow
   .addEdge(START, "validateBrief")
   .addEdge("validateBrief", "researchResources")
-  .addEdge("researchResources", "calculateSchedule")
-  .addEdge("calculateSchedule", "generateDraft")
+  .addEdge("researchResources", "generateDraft")
   .addEdge("generateDraft", "reviewDraft")
 
   // Conditional routing
@@ -202,3 +211,29 @@ export const trainingWorkflow = new StateGraph(TrainingWorkflowState)
   .addEdge("flagForHumanReview", END)
 
   .compile();
+
+function contentToText(content: unknown): string {
+  if (typeof content === "string") {
+    return content;
+  }
+
+  if (Array.isArray(content)) {
+    return content
+      .map((part: unknown) => {
+        if (typeof part === "string") {
+          return part;
+        }
+
+        if (typeof part === "object" && part !== null && "text" in part) {
+          const text = (part as { text?: unknown }).text;
+          return typeof text === "string" ? text : "";
+        }
+
+        return "";
+      })
+      .filter(Boolean)
+      .join("\n");
+  }
+
+  return "";
+}

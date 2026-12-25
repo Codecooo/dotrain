@@ -3,14 +3,15 @@ import { trainingWorkflow } from "./trainingWorkflow";
 async function main() {
   const initialState = {
     brief: `
-      Develop a one-day leadership training program
-      for newly appointed managers.
+Topic: Leadership Communication
 
-      The program must cover coaching conversations,
-      effective feedback and practical learning activities.
+Target audience: New managers
 
-      Include three training modules and make the material
-      suitable for corporate employees.
+Duration: 240 minutes
+
+Break duration: 30 minutes
+
+Modules: 3
     `,
 
     totalMinutes: 420,
