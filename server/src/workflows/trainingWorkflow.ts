@@ -5,8 +5,8 @@ import { chatModel } from "../config/model";
 import { HumanMessage, SystemMessage } from "langchain";
 import {
   buildDraftPrompt,
+  formatTrainingBrief,
   REVIEW_SYSTEM_PROMPT,
-  TRAINING_SYSTEM_PROMPT,
 } from "../config/prompt";
 import z from "zod";
 import { routeAfterReview } from "./routing";
@@ -16,29 +16,7 @@ import {
 } from "../agents/trainingAgent";
 import { TrainingDocumentSchema } from "dotrain-contracts";
 
-import type { TrainingBrief } from "dotrain-contracts";
 
-export function formatTrainingBrief(brief: TrainingBrief) {
-  return `
-Training Title: ${brief.trainingTitle}
-
-Target Audience: ${brief.targetAudience}
-
-Duration: ${brief.duration}
-
-Learning Objectives:
-${brief.objectives}
-
-Delivery Method: ${brief.deliveryMethod}
-
-Participants: ${brief.participants}
-
-Preferred Tone: ${brief.preferredTone}
-
-Additional Requirements:
-${brief.additionalRequirements}
-  `.trim();
-}
 
 export const researchResources = async (
   state: typeof TrainingWorkflowState.State,

@@ -18,7 +18,7 @@ export const TrainingBriefSchema = z.strictObject({
     .trim()
     .default("professional, insightful, interactive, and friendly"),
 
-  preferredModuleCount: z.number().int().min(4).max(20).nullable(),
+  preferredModuleCount: z.number().int().min(1).max(20).nullable(),
 
   additionalRequirements: z
     .string()

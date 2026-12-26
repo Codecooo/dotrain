@@ -13,13 +13,13 @@ Create a complete and comprehensive training curriculum using
 the information below.
 
 TRAINING BRIEF:
-${context.brief}
+${formatTrainingBrief(context.brief)}
 
 RESEARCH FINDINGS:
 ${context.researchNotes}
 
 SESSION REQUIREMENTS:
-Number of modules: ${context.brief.preferredModuleCount}
+Number of modules: ${context.brief.preferredModuleCount ?? "No preferred module specified by user"}
 
 PREVIOUS REVIEW FEEDBACK:
 ${context.reviewFeedback || "No previous feedback."}
@@ -33,6 +33,29 @@ learning activities, and assessments. The module count in research findings shou
 take precedent over the user-provided preferred module count. 
   `;
 }
+
+export function formatTrainingBrief(brief: TrainingBrief) {
+  return `
+Training Title: ${brief.trainingTitle}
+
+Target Audience: ${brief.targetAudience}
+
+Duration: ${brief.duration}
+
+Learning Objectives:
+${brief.objectives}
+
+Delivery Method: ${brief.deliveryMethod}
+
+Participants: ${brief.participants}
+
+Preferred Tone: ${brief.preferredTone}
+
+Additional Requirements:
+${brief.additionalRequirements}
+  `.trim();
+}
+
 
 export const TRAINING_SYSTEM_PROMPT = `
 You are a professional corporate curriculum developer.

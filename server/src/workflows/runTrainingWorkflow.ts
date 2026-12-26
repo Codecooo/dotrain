@@ -3,13 +3,13 @@ import { trainingWorkflow } from "./trainingWorkflow";
 async function main() {
   const initialState = {
     brief: {
-      trainingTitle: " Leadership Training for Middle Manager",
+      trainingTitle: "Leadership Training for Middle Manager",
       targetAudience: "Corporate Managers, Junior Manager, Middle Management",
-      duration: "3 days",
+      duration: "1 day",
       objectives: "Leadership, communication, decision-making",
       deliveryMethod: "In-person",
       participants: 25,
-      preferredModuleCount: 8,
+      preferredModuleCount: 1,
       additionalRequirements: "Include practical group activities",
     },
   };
