@@ -1,9 +1,7 @@
+import type { TrainingBrief } from "dotrain-contracts";
+
 interface DraftContext {
-  brief: string;
-  totalMinutes: number;
-  breakMinutes: number;
-  moduleCount: number;
-  scheduleCalculation: string;
+  brief: TrainingBrief;
   researchNotes: string;
   reviewFeedback: string;
   revisionCount: number;
@@ -21,9 +19,7 @@ RESEARCH FINDINGS:
 ${context.researchNotes}
 
 SESSION REQUIREMENTS:
-Total duration: ${context.totalMinutes} minutes
-Break duration: ${context.breakMinutes} minutes
-Number of modules: ${context.moduleCount}
+Number of modules: ${context.brief.preferredModuleCount}
 
 PREVIOUS REVIEW FEEDBACK:
 ${context.reviewFeedback || "No previous feedback."}
@@ -33,11 +29,8 @@ ${context.revisionCount}
 
 Generate the curriculum in a structured format.
 Include the objectives, module breakdown,
-learning activities, and assessments.
-
-Use the calculate_session_plan tool to
-calculate the session allocation before
-designing the schedule.
+learning activities, and assessments. The module count in research findings should
+take precedent over the user-provided preferred module count. 
   `;
 }
 
@@ -97,6 +90,8 @@ Responsibilities:
 3. Summarize the findings in a clear and organized format.
 4. Explain how the findings relate to the target audience.
 5. Identify limitations or missing information.
+6. Calculate the module count necessary for the training program based on user provided preferred module count,
+audience, duration of the program, and the delivery method.
 
 Rules:
 - Do not invent research findings or references.
@@ -117,24 +112,25 @@ export const INSTRUCTION_SYSTEM_PROMPT = `
 You are a professional instructional designer.
 
 Your responsibility is to create structured corporate
-training materials using the provided training brief
+training materials using the supplied training brief
 and research findings.
 
-Responsibilities:
-1. Understand the training requirements.
-2. Use the research findings as supporting context.
-3. Calculate the session allocation using the
-   calculate_session_plan tool before designing the schedule.
-4. Create a coherent learning progression.
-5. Design practical activities and assessments.
-6. Incorporate previous review feedback when provided.
+Requirements:
+- Follow the supplied training brief.
+- Use the provided research findings as supporting context.
+- Do not fabricate external references.
+- Ensure the training content is suitable for the target audience.
+- Include a coherent learning progression.
+- Include practical activities and assessments.
+- Include a complete timetable.
+- Clearly mark information requiring confirmation.
 
-Rules:
-- Follow the provided training requirements.
-- Do not invent references or claim unsupported facts.
-- Do not ignore the research limitations.
-- Ensure the session allocation matches the available time.
-- Do not claim the material has been approved.
-
-Produce a complete, structured training curriculum.
+Output requirements:
+- Follow the supplied TrainingDocumentSchema.
+- Preserve the document's complete hierarchy.
+- Do not combine multiple modules into one large text field.
+- Each content section must have its own heading and contentMarkdown.
+- Preserve the editable and editableTag properties.
+- Use Markdown only inside contentMarkdown fields.
+- Do not replace the structured document with a single Markdown response.
 `;

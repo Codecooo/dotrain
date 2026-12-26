@@ -2,21 +2,16 @@ import { trainingWorkflow } from "./trainingWorkflow";
 
 async function main() {
   const initialState = {
-    brief: `
-Topic: Leadership Communication
-
-Target audience: New managers
-
-Duration: 240 minutes
-
-Break duration: 30 minutes
-
-Modules: 3
-    `,
-
-    totalMinutes: 420,
-    breakMinutes: 60,
-    moduleCount: 3,
+    brief: {
+      trainingTitle: " Leadership Training for Middle Manager",
+      targetAudience: "Corporate Managers, Junior Manager, Middle Management",
+      duration: "3 days",
+      objectives: "Leadership, communication, decision-making",
+      deliveryMethod: "In-person",
+      participants: 25,
+      preferredModuleCount: 8,
+      additionalRequirements: "Include practical group activities",
+    },
   };
 
   const result = await trainingWorkflow.invoke(initialState, {

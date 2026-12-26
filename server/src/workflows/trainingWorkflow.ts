@@ -1,40 +1,44 @@
 import { END, START, StateGraph, type GraphNode } from "@langchain/langgraph";
 
 import { TrainingWorkflowState } from "./workflowState";
-import {
-  calculateSessionPlan,
-  searchTrainingResources,
-} from "../tools/trainingTools";
 import { chatModel } from "../config/model";
 import { HumanMessage, SystemMessage } from "langchain";
-import { buildDraftPrompt, TRAINING_SYSTEM_PROMPT } from "../config/prompt";
+import {
+  buildDraftPrompt,
+  REVIEW_SYSTEM_PROMPT,
+  TRAINING_SYSTEM_PROMPT,
+} from "../config/prompt";
 import z from "zod";
 import { routeAfterReview } from "./routing";
 import {
   instructionalDesignerAgent,
   researchAgent,
 } from "../agents/trainingAgent";
+import { TrainingDocumentSchema } from "dotrain-contracts";
 
-export const validateBrief: GraphNode<typeof TrainingWorkflowState> = async (
-  state,
-) => {
-  const brief = state.brief.trim();
+import type { TrainingBrief } from "dotrain-contracts";
 
-  if (brief.length < 20) {
-    throw new Error("Training brief is too short.");
-  }
+export function formatTrainingBrief(brief: TrainingBrief) {
+  return `
+Training Title: ${brief.trainingTitle}
 
-  if (state.breakMinutes >= state.totalMinutes) {
-    throw new Error("Break duration must be shorter than total duration.");
-  }
+Target Audience: ${brief.targetAudience}
 
-  console.log("[validateBrief] Brief validated.");
+Duration: ${brief.duration}
 
-  return {
-    brief,
-    status: "running",
-  };
-};
+Learning Objectives:
+${brief.objectives}
+
+Delivery Method: ${brief.deliveryMethod}
+
+Participants: ${brief.participants}
+
+Preferred Tone: ${brief.preferredTone}
+
+Additional Requirements:
+${brief.additionalRequirements}
+  `.trim();
+}
 
 export const researchResources = async (
   state: typeof TrainingWorkflowState.State,
@@ -46,10 +50,15 @@ export const researchResources = async (
         content: `
           Research relevant information for this training brief:
 
-          ${state.brief}
+          ${formatTrainingBrief(state.brief)}
 
           Focus on information that can support the
-          development of a practical training curriculum.
+          development of a practical training curriculum. If the preferred module count is empty or null,
+          you can decide freely on the module count based on your research, duration of the training,objectives and the audience.
+          The preferred module count should be taken as a baseline not a strict requirement. You should as much as possible
+          stick to the users preferred module count, however you can go beyond or below it if you feel necessary accounting for
+          the audience, duration of the program, objectives, and delivery method. Inside your finding, insert this
+          MODULE COUNT: {count}, if the module count is different from user preferred count, include your reasoning why.
         `,
       },
     ],
@@ -59,22 +68,6 @@ export const researchResources = async (
 
   return {
     researchNotes: contentToText(lastMessage?.content),
-  };
-};
-
-export const calculateSchedule: GraphNode<
-  typeof TrainingWorkflowState
-> = async (state) => {
-  console.log("[calculateSchedule] Calculating schedule...");
-
-  const result = await calculateSessionPlan.invoke({
-    totalMinutes: state.totalMinutes,
-    breakMinutes: state.breakMinutes,
-    moduleCount: state.moduleCount,
-  });
-
-  return {
-    scheduleCalculation: result,
   };
 };
 
@@ -90,10 +83,14 @@ export const generateDraft = async (
     ],
   });
 
-  const lastMessage = result.messages.at(-1);
+  const parsed = TrainingDocumentSchema.safeParse(result.structuredResponse);
+
+  if (!parsed.success) {
+    throw new Error(`Invalid training document: ${parsed.error.message}`);
+  }
 
   return {
-    draft: contentToText(lastMessage?.content),
+    draft: parsed.data,
     status: "running" as const,
   };
 };
@@ -113,34 +110,30 @@ const structuredReviewer = chatModel.withStructuredOutput(ReviewSchema);
 export const reviewDraft: GraphNode<typeof TrainingWorkflowState> = async (
   state,
 ) => {
-  console.log("[reviewDraft] Reviewing draft...");
+  if (!state.draft) {
+    throw new Error("Cannot review an empty training document.");
+  }
 
   const review = await structuredReviewer.invoke([
-    new SystemMessage(TRAINING_SYSTEM_PROMPT),
+    new SystemMessage(REVIEW_SYSTEM_PROMPT),
 
     new HumanMessage(`
-      ORIGINAL BRIEF:
+ORIGINAL BRIEF:
 
-      ${state.brief}
+${formatTrainingBrief(state.brief)}
 
-      RESEARCH NOTES:
+RESEARCH NOTES:
 
-      ${state.researchNotes}
+${state.researchNotes}
 
-      EXPECTED SCHEDULE:
+GENERATED TRAINING DOCUMENT:
 
-      ${state.scheduleCalculation}
-
-      GENERATED DRAFT:
-
-      ${state.draft}
+${JSON.stringify(state.draft, null, 2)}
     `),
   ]);
 
   const approved =
     review.approved && review.score >= 4 && review.issues.length === 0;
-
-  console.log(`[reviewDraft] Score: ${review.score}/5`);
 
   return {
     reviewApproved: approved,
@@ -182,7 +175,6 @@ export const flagForHumanReview: GraphNode<
 };
 
 export const trainingWorkflow = new StateGraph(TrainingWorkflowState)
-  .addNode("validateBrief", validateBrief)
   .addNode("researchResources", researchResources)
   .addNode("generateDraft", generateDraft)
   .addNode("reviewDraft", reviewDraft)
@@ -191,8 +183,7 @@ export const trainingWorkflow = new StateGraph(TrainingWorkflowState)
   .addNode("flagForHumanReview", flagForHumanReview)
 
   // Main workflow
-  .addEdge(START, "validateBrief")
-  .addEdge("validateBrief", "researchResources")
+  .addEdge(START, "researchResources")
   .addEdge("researchResources", "generateDraft")
   .addEdge("generateDraft", "reviewDraft")
 

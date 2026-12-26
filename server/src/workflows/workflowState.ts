@@ -1,22 +1,17 @@
 import * as z from "zod/v4";
-
 import { StateSchema } from "@langchain/langgraph";
+
+import { TrainingBriefSchema, TrainingDocumentSchema } from "dotrain-contracts";
 
 export const TrainingWorkflowState = new StateSchema({
   // User input
-  brief: z.string().min(20),
+  brief: TrainingBriefSchema,
 
-  // Additional scheduling inputs
-  totalMinutes: z.number().int().positive(),
-  breakMinutes: z.number().int().nonnegative(),
-  moduleCount: z.number().int().positive(),
-
-  // Intermediate workflow results
+  // Research output
   researchNotes: z.string().default(""),
-  scheduleCalculation: z.string().default(""),
 
-  // Generated content
-  draft: z.string().default(""),
+  // Generated document
+  draft: TrainingDocumentSchema.nullable().default(null),
 
   // Review results
   reviewApproved: z.boolean().default(false),

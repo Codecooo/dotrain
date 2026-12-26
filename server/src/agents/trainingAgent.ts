@@ -1,4 +1,4 @@
-import { createAgent } from "langchain";
+import { createAgent, toolStrategy } from "langchain";
 
 import { chatModel } from "../config/model";
 
@@ -10,6 +10,7 @@ import {
   INSTRUCTION_SYSTEM_PROMPT,
   RESEARCH_SYSTEM_PROMPT,
 } from "../config/prompt";
+import { TrainingDocumentSchema } from "dotrain-contracts";
 
 export const researchAgent = createAgent({
   model: chatModel,
@@ -19,6 +20,7 @@ export const researchAgent = createAgent({
 
 export const instructionalDesignerAgent = createAgent({
   model: chatModel,
-  tools: [calculateSessionPlan],
+  tools: [],
+  responseFormat: toolStrategy(TrainingDocumentSchema),
   systemPrompt: INSTRUCTION_SYSTEM_PROMPT,
 });
