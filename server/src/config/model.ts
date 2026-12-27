@@ -1,13 +1,7 @@
-import { ChatGroq } from "@langchain/groq";
+import { ChatOllama } from "@langchain/ollama";
 
-const apiKey = process.env.GROQ_API_KEY;
+const model = process.env.LOCAL_MODEL ?? "granite4.2:3b";
 
-if (!apiKey) {
-  throw new Error("GROQ_API_KEY is not configured.");
-}
-
-const model = process.env.GROQ_MODEL ?? "openai/gpt-oss-20b";
-
-export const chatModel = new ChatGroq({
+export const chatModel = new ChatOllama({
   model,
 });
