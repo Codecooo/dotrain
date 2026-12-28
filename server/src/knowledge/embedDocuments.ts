@@ -9,7 +9,7 @@ const embeddings = new OllamaEmbeddings({
 
 const BATCH_SIZE = 8;
 
-type EmbeddedChunk = {
+export type EmbeddedChunk = {
   document: Document;
   embedding: number[];
 };
